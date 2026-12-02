@@ -8,6 +8,8 @@ then
   exit
 fi
 
+INPUT=${1//\'/\'\'}
+
 if [[ $1 =~ ^[0-9]+$ ]]
 then
   CONDITION="e.atomic_number = $1"
